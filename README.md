@@ -5,9 +5,9 @@ A Serialiser with 8B/10B Encoding. This repository contains the Verilog source c
 ![LTspice Schematic](images/schematic.png)
 
 **Source Files**
-[encoder.v](Verilog/src/encoder.v)
-[serializer.v](Verilog/src/serializer.v)
-[encoder_serializer.v](Verilog/src/encoder_serializer.v)
+[encoder.v](Verilog/src/encoder.v)\
+[serializer.v](Verilog/src/serializer.v)\
+[encoder_serializer.v](Verilog/src/encoder_serializer.v)\
 
 **Test Benches**
 [encoder_tb.v](Verilog/tb/encoder_tb.v)
