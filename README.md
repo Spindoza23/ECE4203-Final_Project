@@ -17,3 +17,7 @@ PWL Export:  [pwl_export_tb.v](Verilog/tb/pwl_export_tb.v)
 
 **Test Output**\
 ![Output](images/test_output.png)
+
+**LTspice Files**\
+Schematic: [schematic](LTspice/Final_Lab.asc)\
+Netlist:   [netlist](LTspice/Final_Lab.net)\
