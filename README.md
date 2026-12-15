@@ -15,5 +15,5 @@ Serializer:  [serializer_tb.v](Verilog/tb/serializer_tb.v)\
 Top Module:  [encoder_serializer_tb.v](Verilog/tb/encoder_serializer_tb.v)\
 PWL Export:  [pwl_export_tb.v](Verilog/tb/pwl_export_tb.v)
 
-**Test Output**
+**Test Output**\
 ![Output](images/test_output.png)
