@@ -1,5 +1,5 @@
 # ECE4203-Final_Project
-A Serialiser with 8B/10B Encoding. This repository contains the Verilog source code, LTspice schematic, and other testbenches. A complete report including waveforms, calculations, and a summary can be found [here](docs/ECE4203-Report.pdf).
+A Serialiser with 8B/10B Encoding. This repository contains the Verilog source code, testbenches, and LTspice files. A complete report including waveforms, calculations, and a summary can be found [here](docs/ECE4203-Report.pdf).
 
 **LTspice Schematic**
 ![LTspice Schematic](images/schematic.png)
