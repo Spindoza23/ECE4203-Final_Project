@@ -23,4 +23,4 @@ Schematic: [Final_Lab.asc](LTspice/Final_Lab.asc)\
 Netlist:   [Final_Lab.net](LTspice/Final_Lab.net)
 
 **Report**
-PDF: [FCE4203-Report.pdf](docs/ECE4203-Report.pdf)
+Lab Report: [FCE4203-Report.pdf](docs/ECE4203-Report.pdf)
